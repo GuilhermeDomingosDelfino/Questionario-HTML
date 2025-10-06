@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+
+
+<html>
+    <head>
+        <title>Quiz para Programadores</title>
+
+        <meta name="description" content="Um quiz interativo para tstar seus conhecimentos">
+
+    </head>
+    <body>
+        <header>
+            <h1>Quiz interativo para Programadores</h1>
+            <p>Teste Seus conhecimentos em programação e veja qual sua pontuação</p>
+        </header>
+        <main>
+            <!--Introdução do Quiz-->
+            <section>
+            <h2>Sobre este quiz</h2>
+            <p><strong>Esse quiz</strong> foi criado para testar seus conhecimentos em programação, como <em>linguagens de programação</em>, conceitos basicos e mais.</p>
+            <P>Você encontrara diferentes tipos de perguntas, incluindo multipla escolha, texto e perguntas de data. <br>Desafie-se com este quiz.</P>
+            <p> Você encontrará alguns acrônicos como <abbr title="HyperText Markup Language">HTML</abbr> e <abbr title="Cascading Style Sheets">CSS</abbr>, que são comumente usados em questões relacionadas ao desenvolvimento web</p>
+            </section>
+            <!--Inicio das Perguntas-->
+            <section>
+                <!--Pergunta 1 - Multipla escolha-->
+                <div>
+                    <h3>Pergunta 1 : Qual a linguagem ultilizada para estruturar pagínas web?</h3>
+                    <form>
+                        <input type="radio" value="CSS" id="p1a" name="Pergunta1">
+                        <label for="p1a">CSS</label> 
+                        <br><input type="radio" value="Python" id="p1b" name="Pergunta1">
+                        <label for="p1a">Python</label> 
+                        <br><input type="radio" value="HTML" id="p1c" name="Pergunta1">
+                        <label for="p1a">HTML</label> 
+                        <br><input type="radio" value="JAVASCRIPT" id="p1d" name="Pergunta1">
+                        <label for="p1a">JavaScript</label> 
+                    </form>
+                </div>
+                <!--Pergunta 2 - Texto-->
+                <div>
+                    <h3>Pergunta 2: Na URL <strong>https://www.google.com</strong> o trecho "google.com" é o _____</h3>
+                    <form>
+                        <input type="text" id="p2" name="Pergunta2" placeholder="Digite sua resposta">
+                    </form>
+                </div>
+                <!--Pergunta 3 - senha-->
+                <div>
+                    <h3>Pergunta 3: Escreva um exemplo de senha forte</h3>
+                    <form>
+                        <input type="password" id="p3" name="Pergunta3" placeholder="Digite uma senha">
+                    </form>
+                </div>
+                <!--Pergunta 4 - data-->
+                <div>
+                    <h3>Pergunta 4: Em que ano o HTML lançou sua primeira versão?</h3>
+                    <form>
+                        <input type="date" id="p4" name="Pergunta4">
+                    </form>
+                </div>
+                <!--Pergunta 5 - seleção múltipla-->
+                <div>
+                    <h3>Pergunta 5: Quais dessas tecnologias são consideradas linguagens de programação?</h3>
+                    <form>
+                       <input type="checkbox" id="p5a" name="Pergunta5" value="JavaScript">
+                       <label for="p5a">JAVASCRIPT</label><br>
+
+                       <input type="checkbox" id="p5b" name="Pergunta5" value="HTML">
+                       <label for="p5b">HTML</label><br>
+
+                       <input type="checkbox" id="p5c" name="Pergunta5" value="Pyhon">
+                       <label for="p5c">PYTHON</label><br>
+
+                       <input type="checkbox" id="p5d" name="Pergunta5" value="Java">
+                       <label for="p5d">JAVA</label>
+
+                    </form>
+                </div>
+                <!--Pergunta 6 - Upload de Arquivos-->
+                <div>
+                    <h3>Pergunta 6: Faça upload de um arquivo contendo código HTML</h3>
+                    <form>
+                        <input type="file" accept=".html"  id="p6" name="Pergunta6">
+                    </form>
+                </div>
+                <!--Pergunta 7 - Menu suspenso-->
+                <div>
+                    <h3>Pergunta 7: Selecione o atributo do input q define o seu tipo:</h3>
+                    <form>
+                        <select name="Pergunta7" id="p7" ">
+                            <option value="id"> id </option>
+                            <option value="type"> type </option>
+                            <option value="name"> name </option>
+                            <option value="placeholder"> placehouder </option>
+                        </select>
+                    </form>
+                </div>
+                <!--Pergunta 8 - Imagem-->
+                <div>
+                    <h3>Pergunta 8: Qual linguagem de programação é representada pelo logo tipo abaixo?</h3>
+                    <figure><img src="./assets/5968282.png" alt="Logotipo de uma linguagem de programação">
+                    <figcaption>Figura 1: Uma linguagem de programação</figcaption>
+                    </figure>
+                        <form>
+                        <input type="text" id="p8" name="Pergunta8" placeholder="Digite sua resposta">
+                    </form>
+                </div>
+                <!--Tabela de Pontuação-->
+                <div>
+                    <h2>Tabela de pontuações</h2>
+                    <table border="1">
+                        <thead>
+                            <tr>
+                                <th>Pontuação</th>
+                                <th>Avaliação</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>0-2</td>
+                                <td>Não desista</td>
+                            </tr>
+                            <tr>
+                                <td>3-4</td>
+                                <td>Dá pra melhorar</td>
+                            </tr>
+                            <tr>
+                                <td>5-6</td>
+                                <td>Quase lá</td>
+                            </tr>
+                            <tr>
+                                <td>7-8</td>
+                                <td>Isso ai 😎👍</td>
+                            </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <td colspan="2">Boa Sorte na Proxima</td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+                
+            </section>
+        </main>
+        <footer>
+
+        </footer>
+
+
+    </body>
+</html>
